@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <title>Мастерская — История игрушек</title>
+        <link href="style.css" rel="stylesheet">
+        <script defer src="lib/bootstrap.bundle.min.js"></script>
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html"><img alt="" src="media/logo.jpg"><span>ИСТОРИЯ<br>ИГРУШЕК</span></a>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="epochs.html">Эпохи</a>
+                    <a href="folk.html">Народные игрушки</a>
+                    <a class="active" href="workshop.html">Мастерская</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+                <img alt="" class="ornament" src="media/ornament.jpg">
+            </div>
+        </header>
+        <main>
+            <div class="container inner">
+                <h1>Мастерская тряпичной куклы</h1>
+                <p class="intro">От выбора ткани до готовой игрушки. Моя работа в Blender.</p>
+                <section class="workshop">
+                    <h2>Как рождается тряпичная кукла</h2>
+                    <p class="lead">Загляните в мастерскую</p>
+                    <div class="work-grid">
+                        <div>
+                            <video controls poster="media/blender-preview.png" preload="metadata">
+                                <source src="media/Анимация_кукольная_мастерская_Воробьева — копия.mp4" type="video/mp4"></video>
+                        </div>
+                        <div>
+                            <h3>Из простого лоскута —<br>в любимую игрушку</h3>
+                            <p>Посмотрите, как создаётся традиционная тряпичная кукла.</p>
+                            <ol class="steps">
+                                <li>Материалы — выбираем ткань и нитки</li>
+                                <li>Основа куклы — формируем силуэт</li>
+                                <li>Наряд — добавляем одежду и детали</li>
+                                <li>Готовая кукла — результат работы</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="materials">
+                        <strong>Что понадобится?</strong>
+                        <div><img alt="" src="media/linen.jpg">Лён и хлопок</div>
+                        <div><img alt="" src="media/thread.jpg">Нитки</div>
+                        <div><img alt="" src="media/cloth.jpg">Лоскуты</div>
+                    </div>
+                </section>
+                <section class="story">
+                    <img alt="Сохранённое превью пользовательской сцены Blender" src="media/blender-preview.png">
+                    <div>
+                        <h2>Мой проект в Blender</h2>
+                        <p>В проекте представлена сцена мастерской со сборкой тряпичной куклы. Здесь можно скачать оригинальный файл и открыть его в Blender.</p>
+                        <a class="button" download href="media/doll.blend">Скачать модель .blend</a>
+                    </div>
+                </section>
+                <section class="fact-block">
+                    <h2>Запись в мастерскую</h2>
+                    <form id="signup" onsubmit="return sendForm()">
+                        <label>Ваше имя<input name="name" required></label>
+                        <label>Электронная почта<input name="email" required type="email"></label>
+                        <label>
+                            Выберите занятие
+                            <select name="lesson" required><option value="">Выберите вариант</option><option>Тряпичная кукла</option><option>Роспись игрушки</option></select>
+                        </label>
+                        <label>
+                            Комментарий
+                            <textarea name="comment" rows="3"></textarea>
+                        </label>
+                        <button class="button" type="submit">Записаться</button>
+                    </form>
+                    <p class="small">Учебная форма: данные не отправляются на сервер.</p>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <div class="container footer-inner">
+                <a href="index.html">ИСТОРИЯ ИГРУШЕК</a>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="epochs.html">Эпохи</a>
+                    <a href="folk.html">Народные игрушки</a>
+                    <a class="active" href="workshop.html">Мастерская</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+                <span>✧ ❖ ✧</span>
+            </div>
+        </footer>
+    </body>
+</html>

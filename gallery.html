@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <title>Галерея — История игрушек</title>
+        <link href="style.css" rel="stylesheet">
+        <script defer src="lib/bootstrap.bundle.min.js"></script>
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html"><img alt="" src="media/logo.jpg"><span>ИСТОРИЯ<br>ИГРУШЕК</span></a>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="epochs.html">Эпохи</a>
+                    <a href="folk.html">Народные игрушки</a>
+                    <a href="workshop.html">Мастерская</a>
+                    <a class="active" href="gallery.html">Галерея</a>
+                </nav>
+                <img alt="" class="ornament" src="media/ornament.jpg">
+            </div>
+        </header>
+        <main>
+            <div class="container inner">
+                <h1>Галерея игрушек</h1>
+                <p class="intro">Нажмите на изображение, чтобы рассмотреть его ближе.</p>
+                <div class="gallery">
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/ancient.jpg', 'Древняя Русь')"><img alt="Древняя Русь" src="media/ancient.jpg"></button>
+                        <figcaption>Древняя Русь</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/empire.jpg', 'Российская империя')"><img alt="Российская империя" src="media/empire.jpg"></button>
+                        <figcaption>Российская империя</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/ussr.jpg', 'СССР')"><img alt="СССР" src="media/ussr.jpg"></button>
+                        <figcaption>СССР</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/modern.jpg', 'Современность')"><img alt="Современность" src="media/modern.jpg"></button>
+                        <figcaption>Современность</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/dym.jpg', 'Дымковская игрушка')"><img alt="Дымковская игрушка" src="media/dym.jpg"></button>
+                        <figcaption>Дымковская игрушка</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/bog.jpg', 'Богородская игрушка')"><img alt="Богородская игрушка" src="media/bog.jpg"></button>
+                        <figcaption>Богородская игрушка</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/mat.jpg', 'Матрёшка')"><img alt="Матрёшка" src="media/mat.jpg"></button>
+                        <figcaption>Матрёшка</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail1.jpg', 'Деталь народного искусства 1')"><img alt="Деталь народного искусства 1" src="media/detail1.jpg"></button>
+                        <figcaption>Деталь народного искусства 1</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail2.jpg', 'Деталь народного искусства 2')"><img alt="Деталь народного искусства 2" src="media/detail2.jpg"></button>
+                        <figcaption>Деталь народного искусства 2</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail3.jpg', 'Деталь народного искусства 3')"><img alt="Деталь народного искусства 3" src="media/detail3.jpg"></button>
+                        <figcaption>Деталь народного искусства 3</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail4.jpg', 'Деталь народного искусства 4')"><img alt="Деталь народного искусства 4" src="media/detail4.jpg"></button>
+                        <figcaption>Деталь народного искусства 4</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail5.jpg', 'Деталь народного искусства 5')"><img alt="Деталь народного искусства 5" src="media/detail5.jpg"></button>
+                        <figcaption>Деталь народного искусства 5</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/detail6.jpg', 'Деталь народного искусства 6')"><img alt="Деталь народного искусства 6" src="media/detail6.jpg"></button>
+                        <figcaption>Деталь народного искусства 6</figcaption>
+                    </figure>
+                    <figure>
+                        <button class="photo" data-bs-target="#photo-modal" data-bs-toggle="modal" onclick="showPhoto('media/blender-preview.png', 'Моя сцена Blender')"><img alt="Моя сцена Blender" src="media/blender-preview.png"></button>
+                        <figcaption>Моя сцена Blender</figcaption>
+                    </figure>
+                </div>
+                <div aria-label="Просмотр изображения" class="modal" id="photo-modal" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <button aria-label="Закрыть" class="close" data-bs-dismiss="modal">×</button>
+                            <img alt="" id="large-photo">
+                            <p id="photo-title"></p>
+                        </div>
+                    </div>
+                </div>
+                <section class="fact-block">
+                    <h2>Настройки отображения</h2>
+                    <button class="button" id="text-size" onclick="changeSize()">Увеличить текст</button>
+                    <p>Размер текста сохраняется на этом устройстве.</p>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <div class="container footer-inner">
+                <a href="index.html">ИСТОРИЯ ИГРУШЕК</a>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="epochs.html">Эпохи</a>
+                    <a href="folk.html">Народные игрушки</a>
+                    <a href="workshop.html">Мастерская</a>
+                    <a class="active" href="gallery.html">Галерея</a>
+                </nav>
+                <span>✧ ❖ ✧</span>
+            </div>
+        </footer>
+    </body>
+</html>
